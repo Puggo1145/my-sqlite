@@ -1,0 +1,2 @@
+- sqlite official website: https://www.sqlite.org/index.html
+- cstack sqlite: https://cstack.github.io/db_tutorial/parts/part1.html

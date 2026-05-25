@@ -1,0 +1,207 @@
+{
+  "main": {
+    "id": "166a259e6d7119eb",
+    "type": "split",
+    "children": [
+      {
+        "id": "18d3f4f0e7081a54",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fade1cf2ac165d9f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/Part 1 - Intro and REPL.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Part 1 - Intro and REPL"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e4afe12adc07cb5d",
+    "type": "split",
+    "children": [
+      {
+        "id": "651b9ff210c28320",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4c0b17b1360ba1dc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6a806bd77227b92c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d8779e4e75c42941",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "4ff29a4ebe5d536c",
+    "type": "split",
+    "children": [
+      {
+        "id": "2ae90f5da524d285",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "88a9d5e084b2d562",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "notes/Part 1 - Intro and REPL.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Part 1 - Intro and REPL"
+            }
+          },
+          {
+            "id": "607225d115bd49e4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "notes/Part 1 - Intro and REPL.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Part 1 - Intro and REPL"
+            }
+          },
+          {
+            "id": "5085603b3bb0db84",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e9a13a84ed6c7a05",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "be63fe39669d9736",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "notes/Part 1 - Intro and REPL.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Part 1 - Intro and REPL"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "fade1cf2ac165d9f",
+  "lastOpenFiles": [
+    "src/shadow.c",
+    "build/re.o",
+    "build/main-9b68f7ec.o.tmp",
+    "src/re.c",
+    "build/my-sqlite",
+    "build/main.o",
+    "build",
+    "build/main-56ec4598.o.tmp",
+    "build/main-aa3c9b80.o.tmp",
+    "build/main-e363e1b5.o.tmp",
+    "build/main-ea016b7c.o.tmp",
+    "Resources.md",
+    "notes/Part 1 - Intro and REPL.md",
+    "Untitled.md",
+    "images/execution flow.png",
+    "images/SQLite architecture.png",
+    "Welcome.md"
+  ]
+}
